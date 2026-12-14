@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Privacy policy · rclone-backup</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:0 clamp(1rem,5vw,3rem);max-width:49rem;background:#fbfcf9;color:#152e32;font:1.0625rem/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+header,footer{padding:1.6rem 0}
+header{border-bottom:1px solid #b1c9bf}
+strong,h1,h2{line-height:1.2}
+header strong{display:block;font-size:1.15rem;border-left:.3rem solid #00715d;padding-left:.65rem}
+nav{display:flex;gap:.15rem 1.3rem;flex-wrap:wrap;margin-top:.75rem;font-size:1rem}
+nav a{padding:.55rem 0}
+a{color:#005d50;text-underline-offset:.24em;text-decoration-thickness:.09em}
+a[aria-current]{color:#152e32;font-weight:700;text-decoration-thickness:.18em}
+a:hover{color:#823309}
+a:focus-visible{outline:3px solid #a73708;outline-offset:4px}
+.skip{position:absolute;left:-100vw;top:1rem}
+.skip:focus{left:1rem;padding:.65rem;background:white}
+main{padding:clamp(2rem,6vw,3.8rem) 0}
+h1{font-size:clamp(2rem,6vw,3rem);letter-spacing:-.035em;margin:0 0 1rem}
+h2{font-size:1.32rem;margin:2.1rem 0 .45rem}
+p{margin:.5rem 0 1rem}
+.lead{font-size:1.23rem;color:#315954}
+aside{background:#e5f3ed;padding:1.2rem 1.4rem;margin-top:2rem;border-left:.25rem solid #00715d}
+aside p:last-child{margin-bottom:0}
+footer{border-top:1px solid #b1c9bf;font-size:1rem}
+footer h2{margin:0;font-size:1.12rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<strong>rclone-backup</strong>
+<span>Personal backup with rclone</span>
+<nav aria-label="Main">
+<a href="index.html">Overview</a>
+<a href="privacy.html" aria-current="page">Privacy policy</a>
+<a href="terms.html">Terms of service</a>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<h1>Privacy policy</h1>
+<p class="lead">The owner uses Google data only to store, maintain, verify and recover personal backups.</p>
+<h2>What the tool accesses</h2>
+<p>With the owner’s approval, rclone uses Google’s <code>drive.file</code> permission to create, read, update and remove backup files. It can access files it creates and files explicitly opened or shared with the app.</p>
+<p>It processes backup contents and file details such as identifiers, sizes and modification times. It may also check available storage.</p>
+<h2>Where data goes</h2>
+<p>Restic encrypts file contents on the owner’s computer before upload. Google stores the backup in Drive and can see storage details such as object sizes and timestamps. Some key file details, including device information, may remain visible.</p>
+<p>The computer stores authorization data, a local cache and job records. Restored files can be readable on that computer. The owner protects the computer and keeps recovery credentials separate from Drive.</p>
+<h2>Use and sharing</h2>
+<p>The tool exchanges data with Google for authorization and storage. It does not sell Google data, share it with advertisers or use it for profiling or model training.</p>
+<p>Use of information from Google APIs is subject to the Google API Services User Data Policy, including its Limited Use requirements.</p>
+<h2 id="retention">Retention and deletion</h2>
+<p>The owner keeps daily, weekly and monthly recovery points. Periodic maintenance removes older copies and data no remaining copy needs. Deleting a source file does not erase it from saved copies. Removed items may remain in Drive trash.</p>
+<p>To stop access, the owner can remove the app’s connection in Google Account settings. This can prevent future backups and restores. It does not delete existing copies, local records or credentials.</p>
+<p>For deletion, the owner manages the backup repository, Drive trash and local copies separately. Removing backup data can permanently prevent recovery. Use the support route below for deletion or privacy questions.</p>
+<h2>Website visits</h2>
+<p>These pages do not request Google access, set cookies or run analytics. The hosting provider may log ordinary web requests.</p>
+</main>
+<footer>
+<h2>Support</h2>
+<p>For help, use the support contact shown on the Google consent screen for this app. Never send passwords, sign-in codes or backup keys.</p>
+</footer>
+</body>
+</html>
