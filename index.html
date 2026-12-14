@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Encrypted personal backups · rclone-backup</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:0 clamp(1rem,5vw,3rem);max-width:49rem;background:#fbfcf9;color:#152e32;font:1.0625rem/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+header,footer{padding:1.6rem 0}
+header{border-bottom:1px solid #b1c9bf}
+strong,h1,h2{line-height:1.2}
+header strong{display:block;font-size:1.15rem;border-left:.3rem solid #00715d;padding-left:.65rem}
+nav{display:flex;gap:.15rem 1.3rem;flex-wrap:wrap;margin-top:.75rem;font-size:1rem}
+nav a{padding:.55rem 0}
+a{color:#005d50;text-underline-offset:.24em;text-decoration-thickness:.09em}
+a[aria-current]{color:#152e32;font-weight:700;text-decoration-thickness:.18em}
+a:hover{color:#823309}
+a:focus-visible{outline:3px solid #a73708;outline-offset:4px}
+.skip{position:absolute;left:-100vw;top:1rem}
+.skip:focus{left:1rem;padding:.65rem;background:white}
+main{padding:clamp(2rem,6vw,3.8rem) 0}
+h1{font-size:clamp(2rem,6vw,3rem);letter-spacing:-.035em;margin:0 0 1rem}
+h2{font-size:1.32rem;margin:2.1rem 0 .45rem}
+p{margin:.5rem 0 1rem}
+.lead{font-size:1.23rem;color:#315954}
+aside{background:#e5f3ed;padding:1.2rem 1.4rem;margin-top:2rem;border-left:.25rem solid #00715d}
+aside p:last-child{margin-bottom:0}
+footer{border-top:1px solid #b1c9bf;font-size:1rem}
+footer h2{margin:0;font-size:1.12rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<strong>rclone-backup</strong>
+<span>Personal backup with rclone</span>
+<nav aria-label="Main">
+<a href="index.html" aria-current="page">Overview</a>
+<a href="privacy.html">Privacy policy</a>
+<a href="terms.html">Terms of service</a>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<h1>Encrypted personal backups</h1>
+<p class="lead">This tool saves encrypted copies of selected files from the owner’s computer to the owner’s Google Drive.</p>
+<h2>How it works</h2>
+<p>On the computer, restic encrypts each backup before rclone sends it to Drive. The owner can check saved copies and restore files locally.</p>
+<h2>Why it needs Drive access</h2>
+<p>Google’s <code>drive.file</code> permission lets the tool create and manage its backup files. It reads them to check and restore data. It removes unused backup data as older copies expire.</p>
+<p>The permission covers files the app creates or that the owner explicitly opens or shares with it. The tool does not request access to the entire Drive.</p>
+<aside aria-label="Who can use this tool"><strong>For the owner only</strong>
+<p>This independent setup uses rclone and restic. It offers no public backup service. Visitors should decline any unexpected authorization request.</p></aside>
+</main>
+<footer>
+<h2>Support</h2>
+<p>For help, use the support contact shown on the Google consent screen for this app. Never send passwords, sign-in codes or backup keys.</p>
+</footer>
+</body>
+</html>
